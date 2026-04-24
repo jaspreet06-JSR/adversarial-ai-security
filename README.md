@@ -85,26 +85,17 @@ Then open:
 * Adversarial training improves robustness
 
 🧪 Demo
-### 🖥️ Streamlit UI
-![App UI](assets/app_ui.png)
-
 CNN Attack Visualization
 * Original vs FGSM vs PGD comparison
 * Noise visualization
-### ⚡ CNN Attack (FGSM / PGD)
-![CNN Attack](assets/cnn_attack.png)
 
 Face Recognition Demo
 * Real-time webcam input
 * Adversarial noise affects identity prediction
-### 🎥 Face Recognition (Normal)
 
+![App UI](assets/app_ui.png)
+![CNN Attack](assets/cnn_attack.png)
 ![Face Normal](assets/face_demo_normal.png)
-
----
-
-### ⚠️ Face Recognition (With Attack)
-
 ![Face Attack](assets/face_demo_attack.png)
 
 🖥️ System Details
