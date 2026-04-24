@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+matplotlib
+tqdm
+streamlit
+pillow
+opencv-python
+face_recognition
